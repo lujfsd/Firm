@@ -1,0 +1,16 @@
+[Unit]
+Description=Firm Rust API
+After=network.target postgresql.service
+
+[Service]
+User=root
+Group=root
+EnvironmentFile=/etc/firm/firm-api.env
+WorkingDirectory=/opt/firm
+ExecStart=/opt/firm/firm-api
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+
