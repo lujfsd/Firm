@@ -1,0 +1,11 @@
+{
+  "name": "firm-moderation",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@alicloud/green20220302": "^3.3.0",
+    "@alicloud/openapi-client": "^0.4.15",
+    "@alicloud/tea-util": "^1.4.11"
+  }
+}
